@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>《原神》官方网站 - 全新版本「空月之歌·行律」上线！</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 - 仿官方风格 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://patchwiki.biligame.com/resources/assets/images/logo/logo_ys.png" alt="原神" class="logo-img">
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">首页</a>
+                <a href="#news" class="nav-link">新闻</a>
+                <a href="#characters" class="nav-link">角色</a>
+                <a href="#world" class="nav-link">世界</a>
+                <a href="#download" class="nav-link">下载</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#download" class="nav-cta">立即下载</a>
+            </div>
+            <button class="menu-toggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 - 使用官方截图 -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164281/6c30b10597dcf10fc2e197288ac8aea2_4374542654584617898.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164284/c610532cf7cca0c1f5f7745a88fe82cf_5968913504610213891.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164283/1711ad7592eebd59501b396da6252831_2443692783726170695.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164282/be3ebb5c9a4de42e74da506dfaa59516_7755735501124901151.jpg')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-version">
+                <span class="version-tag">全新版本</span>
+                <span class="version-name">「空月之歌·行律」</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-main">虚空劫灰往世书</span>
+                <span class="title-sub">月之七版本现已上线</span>
+            </h1>
+            <p class="hero-description">
+                踏入提瓦特大陆，探索七国风光，结识传奇伙伴，书写属于你的冒险篇章
+            </p>
+            <div class="hero-actions">
+                <a href="#download" class="btn btn-primary">
+                    <span>立即下载</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="https://www.bilibili.com/video/BV1GJ411x7h7" class="btn btn-video" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    <span>观看预告片</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-indicators">
+            <button class="indicator active" data-slide="0"></button>
+            <button class="indicator" data-slide="1"></button>
+            <button class="indicator" data-slide="2"></button>
+            <button class="indicator" data-slide="3"></button>
+        </div>
+    </section>
+
+    <!-- 新闻动态 -->
+    <section id="news" class="section news-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">最新资讯</h2>
+                <a href="https://genshin.hoyoverse.com/en/news" target="_blank" class="view-all">查看全部 →</a>
+            </div>
+            <div class="news-grid">
+                <a href="https://wiki.biligame.com/ys/%E6%B4%9B%E6%81%A9" target="_blank" class="news-card featured">
+                    <div class="news-image">
+                        <img src="https://fastcdn.mihoyo.com/content-v2/hk4e/164281/6c30b10597dcf10fc2e197288ac8aea2_4374542654584617898.jpg" alt="新版本">
+                        <span class="news-tag">版本更新</span>
+                    </div>
+                    <div class="news-info">
+                        <time>2026-06-05</time>
+                        <h3>「空月之歌·行律」版本更新说明</h3>
+                        <p>全新区域、全新角色、全新剧情即将上线，探索虚空劫灰的奥秘</p>
+                    </div>
+                </a>
+                <a href="https://wiki.biligame.com/ys/%E6%B4%9B%E6%81%A9" target="_blank" class="news-card">
+                    <div class="news-info">
+                        <time>2026-06-03</time>
+                        <h3>新角色「洛恩」角色前瞻</h3>
+                        <p>五星角色「洛恩」即将加入限定祈愿</p>
+                    </div>
+                </a>
+                <a href="https://wiki.biligame.com/ys/%E8%A7%92%E8%89%B2" target="_blank" class="news-card">
+                    <div class="news-info">
+                        <time>2026-06-01</time>
+                        <h3>「月之七」版本OST正式上线</h3>
+                        <p>聆听来自提瓦特的天籁之音</p>
+                    </div>
+                </a>
+                <a href="https://wiki.biligame.com/ys/%E9%A6%96%E9%A1%B5" target="_blank" class="news-card">
+                    <div class="news-info">
+                        <time>2026-05-28</time>
+                        <h3>「幻影狂想」活动即将开启</h3>
+                        <p>参与活动获取丰厚奖励</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 角色展示 - 使用官方角色图 -->
+    <section id="characters" class="section characters-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">伙伴同行</span>
+                <h2 class="section-title">结识传奇角色</h2>
+                <p class="section-subtitle">每位角色都有独特的元素力量和动人的故事</p>
+            </div>
+            <div class="characters-showcase">
+                <a href="https://wiki.biligame.com/ys/%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B" target="_blank" class="character-featured">
+                    <div class="character-bg" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164284/c610532cf7cca0c1f5f7745a88fe82cf_5968913504610213891.jpg')"></div>
+                    <div class="character-detail">
+                        <div class="element-icon electro">
+                            <svg viewBox="0 0 40 40" fill="currentColor">
+                                <polygon points="20,2 8,22 18,22 14,38 32,16 22,16 26,2"/>
+                            </svg>
+                        </div>
+                        <h3 class="char-name">雷电将军</h3>
+                        <p class="char-title">一心净土</p>
+                        <p class="char-desc">稻妻幕府的最高统治者，追求永恒的雷之神</p>
+                        <span class="char-link">了解更多 →</span>
+                    </div>
+                </a>
+                <div class="characters-grid">
+                    <a href="https://wiki.biligame.com/ys/%E6%B4%9B%E6%81%A9" target="_blank" class="character-card" data-element="pyro">
+                        <img src="https://patchwiki.biligame.com/images/ys/thumb/a/a1/674ifrun5s3gm8el5rcqdx6qedc69io.png/60px-%E6%B4%9B%E6%81%A9%E5%A4%B4%E5%83%8F.png" alt="洛恩" class="char-avatar">
+                        <div class="char-info">
+                            <span class="element-badge pyro">火</span>
+                            <h4>洛恩</h4>
+                            <p>「月之七」新角色</p>
+                        </div>
+                    </a>
+                    <a href="https://wiki.biligame.com/ys/%E5%B0%BC%E5%8F%AF" target="_blank" class="character-card" data-element="anemo">
+                        <img src="https://patchwiki.biligame.com/images/ys/thumb/4/48/mgdujgb84gvtf5ii1a4z5yts8jlcj6r.png/60px-%E5%B0%BC%E5%8F%AF%E5%A4%B4%E5%83%8F.png" alt="尼可" class="char-avatar">
+                        <div class="char-info">
+                            <span class="element-badge anemo">风</span>
+                            <h4>尼可</h4>
+                            <p>自由之风的守护者</p>
+                        </div>
+                    </a>
+                    <a href="https://wiki.biligame.com/ys/%E5%B8%83%E4%BC%A6%E5%A6%AE" target="_blank" class="character-card" data-element="cryo">
+                        <img src="https://patchwiki.biligame.com/images/ys/thumb/5/58/eldg9xlww3sk4uhqpyifjn68j1j7zf4.png/60px-%E5%B8%83%E4%BC%A6%E5%A6%AE%E5%A4%B4%E5%83%8F.png" alt="布伦妮" class="char-avatar">
+                        <div class="char-info">
+                            <span class="element-badge cryo">冰</span>
+                            <h4>布伦妮</h4>
+                            <p>霜雪的意志</p>
+                        </div>
+                    </a>
+                    <a href="https://wiki.biligame.com/ys/%E8%8E%89%E5%A5%88%E5%A8%85" target="_blank" class="character-card" data-element="dendro">
+                        <img src="https://patchwiki.biligame.com/images/ys/thumb/4/46/ib1zhj4t2i0i690mpggtcttjh8tqxuv.png/60px-%E8%8E%89%E5%A5%88%E5%A8%85%E5%A4%B4%E5%83%8F.png" alt="莉奈娅" class="char-avatar">
+                        <div class="char-info">
+                            <span class="element-badge dendro">草</span>
+                            <h4>莉奈娅</h4>
+                            <p>智慧之森的学者</p>
+                        </div>
+                    </a>
+                    <a href="https://wiki.biligame.com/ys/%E6%B3%95%E5%B0%94%E4%BC%BD" target="_blank" class="character-card" data-element="geo">
+                        <img src="https://patchwiki.biligame.com/images/ys/thumb/8/86/18iyx82mfjy7aolrtehurvyg6r5j8mm.png/60px-%E6%B3%95%E5%B0%94%E4%BC%BD%E5%A4%B4%E5%83%8F.png" alt="法尔伽" class="char-avatar">
+                        <div class="char-info">
+                            <span class="element-badge geo">岩</span>
+                            <h4>法尔伽</h4>
+                            <p>西风骑士团的传说</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 世界探索 - 使用官方截图 -->
+    <section id="world" class="section world-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">七国风光</span>
+                <h2 class="section-title">探索广袤世界</h2>
+                <p class="section-subtitle">从蒙德的风车田野到须弥的雨林沙漠，每一处都充满惊喜</p>
+            </div>
+            <div class="world-gallery">
+                <a href="https://wiki.biligame.com/ys/%E8%92%99%E5%BE%B7" target="_blank" class="world-item" data-region="mondstadt">
+                    <div class="world-image" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164283/1711ad7592eebd59501b396da6252831_2443692783726170695.jpg')"></div>
+                    <div class="world-overlay">
+                        <div class="world-element anemo">风</div>
+                        <h3>蒙德</h3>
+                        <p>风与自由之城</p>
+                    </div>
+                </a>
+                <a href="https://wiki.biligame.com/ys/%E7%92%96%E6%9C%88" target="_blank" class="world-item" data-region="liyue">
+                    <div class="world-image" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164282/be3ebb5c9a4de42e74da506dfaa59516_7755735501124901151.jpg')"></div>
+                    <div class="world-overlay">
+                        <div class="world-element geo">岩</div>
+                        <h3>璃月</h3>
+                        <p>岩与契约之港</p>
+                    </div>
+                </a>
+                <a href="https://wiki.biligame.com/ys/%E7%A8%BB%E5%A6%BB" target="_blank" class="world-item" data-region="inazuma">
+                    <div class="world-image" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164281/6c30b10597dcf10fc2e197288ac8aea2_4374542654584617898.jpg')"></div>
+                    <div class="world-overlay">
+                        <div class="world-element electro">雷</div>
+                        <h3>稻妻</h3>
+                        <p>雷与永恒之岛</p>
+                    </div>
+                </a>
+                <a href="https://wiki.biligame.com/ys/%E9%A1%BB%E5%BC%A5" target="_blank" class="world-item" data-region="sumeru">
+                    <div class="world-image" style="background-image: url('https://fastcdn.mihoyo.com/content-v2/hk4e/164284/c610532cf7cca0c1f5f7745a88fe82cf_5968913504610213891.jpg')"></div>
+                    <div class="world-overlay">
+                        <div class="world-element dendro">草</div>
+                        <h3>须弥</h3>
+                        <p>草与智慧之林</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 游戏特色 -->
+    <section class="section features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">核心玩法</span>
+                <h2 class="section-title">无尽可能</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2"/>
+                            <path d="M32 12 C40 20, 48 32, 40 44 C36 50, 28 50, 24 44 C16 32, 24 20, 32 12" fill="currentColor" opacity="0.3"/>
+                            <circle cx="32" cy="32" r="8" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>元素反应</h3>
+                    <p>七种元素相互交织，创造出华丽的元素反应</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M8 48 L32 8 L56 48 Z" stroke="currentColor" stroke-width="2" fill="currentColor" opacity="0.2"/>
+                            <path d="M20 48 L32 20 L44 48" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>开放世界</h3>
+                    <p>攀爬、游泳、滑翔，无缝大世界任你探索</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <rect x="12" y="12" width="40" height="40" rx="4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 28 L52 28 M28 12 L28 52" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>多人合作</h3>
+                    <p>与好友组队挑战强敌，共同探索世界</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="20" r="12" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="20" cy="40" r="8" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="44" cy="40" r="8" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>策略战斗</h3>
+                    <p>灵活切换角色，利用元素克制，打造最强队伍</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 下载区域 -->
+    <section id="download" class="section download-section">
+        <div class="download-bg">
+            <img src="https://fastcdn.mihoyo.com/content-v2/hk4e/164283/1711ad7592eebd59501b396da6252831_2443692783726170695.jpg" alt="" class="download-bg-img">
+        </div>
+        <div class="container">
+            <div class="download-content">
+                <h2 class="download-title">开启你的冒险</h2>
+                <p class="download-subtitle">提瓦特大陆等待着你的到来</p>
+                <div class="platform-buttons">
+                    <a href="https://apps.apple.com/app/genshin-impact/id1517784024" target="_blank" class="platform-btn">
+                        <img src="https://fastcdn.mihoyo.com/static-resource-v2/2025/09/02/f3cb1daa63a82ecbcbfff7b1095981a1_6615593770100377227.png" alt="App Store" class="platform-img">
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact" target="_blank" class="platform-btn">
+                        <img src="https://fastcdn.mihoyo.com/static-resource-v2/2025/09/02/54bae608bd6d0c5073e88e6b36817021_3807839213237517863.png" alt="Google Play" class="platform-img">
+                    </a>
+                    <a href="https://genshin.hoyoverse.com/en/download" target="_blank" class="platform-btn">
+                        <img src="https://fastcdn.mihoyo.com/static-resource-v2/2025/09/02/24eb80023db00b651b036a95b4478937_1709741870460080962.png" alt="PC Download" class="platform-img">
+                    </a>
+                    <a href="https://store.playstation.com/concept/10005894" target="_blank" class="platform-btn">
+                        <img src="https://fastcdn.mihoyo.com/static-resource-v2/2025/09/02/646c3812722d000499adaf9b2d618d92_6994741795378208394.png" alt="PlayStation" class="platform-img">
+                    </a>
+                </div>
+                <p class="download-note">免费游玩 · 支持跨平台存档</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="https://patchwiki.biligame.com/resources/assets/images/logo/logo_ys.png" alt="原神" class="footer-logo-img">
+                </div>
+                <div class="footer-social">
+                    <a href="https://weibo.com/u/6988922780" target="_blank" class="social-link" aria-label="微博">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M10.1 18.3c-3.7.4-6.9-1.3-7.2-3.7-.3-2.4 2.5-4.7 6.2-5.1 3.7-.4 6.9 1.3 7.2 3.7.3 2.4-2.5 4.7-6.2 5.1zM20.7 8.5c-.4-1.5-2-2.4-3.5-2h-.1c-.3 0-.5-.2-.5-.5s.2-.5.5-.5c2-.5 4 .7 4.5 2.6 0 .1 0 .3-.1.4-.1.1-.3.2-.4.2-.1 0-.3-.1-.4-.2z"/>
+                        </svg>
+                    </a>
+                    <a href="https://space.bilibili.com/401742377" target="_blank" class="social-link" aria-label="B站">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906L17.813 4.653zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773H5.333zm4 5.093c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V13.66c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373zm5.334 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V13.66c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373z"/>
+                        </svg>
+                    </a>
+                    <a href="https://genshin.hoyoverse.com/en" target="_blank" class="social-link" aria-label="官网">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>游戏</h4>
+                    <a href="https://wiki.biligame.com/ys/%E8%A7%92%E8%89%B2" target="_blank">角色</a>
+                    <a href="https://wiki.biligame.com/ys/%E6%AD%A6%E5%99%A8" target="_blank">武器</a>
+                    <a href="https://wiki.biligame.com/ys/%E5%9C%A3%E9%81%97%E7%89%A9" target="_blank">圣遗物</a>
+                    <a href="https://wiki.biligame.com/ys/%E4%BB%BB%E5%8A%A1" target="_blank">任务</a>
+                </div>
+                <div class="footer-column">
+                    <h4>社区</h4>
+                    <a href="https://www.hoyolab.com/genshin" target="_blank">HoYoLab</a>
+                    <a href="https://space.bilibili.com/401742377" target="_blank">B站官方</a>
+                    <a href="https://wiki.biligame.com/ys/%E9%A6%96%E9%A1%B5" target="_blank">Wiki首页</a>
+                </div>
+                <div class="footer-column">
+                    <h4>支持</h4>
+                    <a href="https://cs.hoyoverse.com/" target="_blank">客服中心</a>
+                    <a href="https://wiki.biligame.com/ys/%E6%96%B0%E6%89%8B%E6%95%99%E7%A8%8B" target="_blank">新手教程</a>
+                    <a href="https://wiki.biligame.com/ys/%E8%A7%92%E8%89%B2%E7%AA%81%E7%A0%B4%E4%B8%80%E8%A7%88" target="_blank">培养指南</a>
+                </div>
+                <div class="footer-column">
+                    <h4>关于</h4>
+                    <a href="https://www.hoyoverse.com/about-us" target="_blank">关于我们</a>
+                    <a href="https://genshin.hoyoverse.com/en/company/privacy" target="_blank">隐私政策</a>
+                    <a href="https://genshin.hoyoverse.com/en/company/terms" target="_blank">用户协议</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © COGNOSPHERE. All Rights Reserved.</p>
+                <p>《原神》由 miHoYo 开发，COGNOSPHERE 发行</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
