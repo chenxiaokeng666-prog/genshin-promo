@@ -19,7 +19,8 @@ function initHeroSlider() {
     const slides = document.querySelectorAll('.hero-slide');
     const indicators = document.querySelectorAll('.indicator');
     let currentSlide = 0;
-    let slideInterval;
+    let slideInterval = null;
+    let isHovered = false;
 
     // 切换幻灯片
     function goToSlide(index) {
@@ -40,12 +41,15 @@ function initHeroSlider() {
 
     // 开始自动轮播
     function startSlider() {
-        slideInterval = setInterval(nextSlide, 5000);
+        if (!isHovered && slideInterval === null) {
+            slideInterval = setInterval(nextSlide, 5000);
+        }
     }
 
     // 停止自动轮播
     function stopSlider() {
         clearInterval(slideInterval);
+        slideInterval = null;
     }
 
     // 点击指示器切换
@@ -59,8 +63,18 @@ function initHeroSlider() {
 
     // 鼠标悬停暂停
     const hero = document.querySelector('.hero');
-    hero.addEventListener('mouseenter', stopSlider);
-    hero.addEventListener('mouseleave', startSlider);
+    hero.addEventListener('pointerenter', (event) => {
+        if (event.pointerType !== 'touch') {
+            isHovered = true;
+            stopSlider();
+        }
+    });
+    hero.addEventListener('pointerleave', (event) => {
+        if (event.pointerType !== 'touch') {
+            isHovered = false;
+            startSlider();
+        }
+    });
 
     // 开始轮播
     startSlider();
