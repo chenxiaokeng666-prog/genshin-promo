@@ -991,6 +991,27 @@ img {
 @media (max-width: 1024px) {
     .nav-links {
         display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        max-height: calc(100vh - 70px);
+        max-height: calc(100dvh - 70px);
+        overflow-y: auto;
+        padding: var(--space-2) var(--space-6);
+        background: var(--color-bg-dark);
+        border-bottom: 1px solid rgba(212, 168, 83, 0.2);
+    }
+
+    .menu-toggle[aria-expanded="true"] + .nav-links {
+        display: flex;
+    }
+
+    .nav-links .nav-link {
+        padding: var(--space-3) 0;
     }
 
     .nav-actions {
