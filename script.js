@@ -92,12 +92,39 @@ function initNavbar() {
     });
 
     // 移动端菜单
-    if (menuToggle) {
-        menuToggle.addEventListener('click', function() {
-            navLinks.classList.toggle('active');
-            menuToggle.classList.toggle('active');
-        });
+    const mobileViewport = window.matchMedia('(max-width: 1024px)');
+
+    function closeMobileMenu() {
+        if (menuToggle.getAttribute('aria-expanded') !== 'true') {
+            return;
+        }
+
+        const restoreFocus = mobileViewport.matches && navLinks.contains(document.activeElement);
+        menuToggle.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) {
+            menuToggle.focus({ preventScroll: true });
+        }
     }
+
+    menuToggle.addEventListener('click', function() {
+        if (menuToggle.getAttribute('aria-expanded') === 'true') {
+            closeMobileMenu();
+        } else {
+            menuToggle.setAttribute('aria-expanded', 'true');
+        }
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeMobileMenu();
+        }
+    });
+
+    mobileViewport.addEventListener('change', function(e) {
+        if (!e.matches) {
+            closeMobileMenu();
+        }
+    });
 
     // 平滑滚动
     links.forEach(link => {
@@ -115,11 +142,7 @@ function initNavbar() {
                     behavior: 'smooth'
                 });
 
-                // 关闭移动菜单
-                if (navLinks.classList.contains('active')) {
-                    navLinks.classList.remove('active');
-                    menuToggle.classList.remove('active');
-                }
+                closeMobileMenu();
             }
         });
     });
@@ -253,16 +276,6 @@ function throttle(func, limit) {
 
 // 键盘导航支持
 document.addEventListener('keydown', function(e) {
-    // ESC 关闭移动菜单
-    if (e.key === 'Escape') {
-        const navLinks = document.querySelector('.nav-links');
-        const menuToggle = document.querySelector('.menu-toggle');
-        if (navLinks && navLinks.classList.contains('active')) {
-            navLinks.classList.remove('active');
-            menuToggle.classList.remove('active');
-        }
-    }
-
     // 左右箭头切换轮播
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
         const slides = document.querySelectorAll('.hero-slide');
